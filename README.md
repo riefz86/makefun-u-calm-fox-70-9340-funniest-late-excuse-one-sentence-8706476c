@@ -10,7 +10,7 @@ Entry for the make.fun bounty **"Funniest Late Excuse: One Sentence, Judged"** (
 
 > Sorry I’m late — the office coffee machine promoted itself to my manager and held me in a performance review about my punctuality.
 
-(127 characters, one sentence.)
+(130 characters, one sentence.)
 
 ## How it works
 
